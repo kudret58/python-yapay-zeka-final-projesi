@@ -1,0 +1,22 @@
+# --- GIZLI BILGILER (asla yuklenmemeli) ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Proje ciktilari ---
+output/*.png
+output/*.txt
+!output/.gitkeep
+
+# --- Editor / isletim sistemi ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

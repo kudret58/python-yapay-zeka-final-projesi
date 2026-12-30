@@ -1,0 +1,7 @@
+# Python ve Yapay Zeka Final Projesi - Bagimliliklar
+# Kurulum:  pip install -r requirements.txt
+
+requests>=2.31.0          # 1. ADIM: GitHub REST API ve LLM/Bot HTTP istekleri
+pandas>=2.0.0             # 2. ADIM: DataFrame ile veri isleme, filtreleme, groupby
+matplotlib>=3.7.0         # 2. ADIM: Grafik cizimi ve filigran
+python-dotenv>=1.0.0      # Gizli anahtarlari .env dosyasindan okuma
